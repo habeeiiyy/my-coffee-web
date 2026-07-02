@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Coffee</title>
+
+  
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+  <a class="navbar-brand" href="#">Habeeiiyy Coffee</a>
+
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+   <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+           <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+         <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  
+  <header id="home" class="hero text-center text-white">
+    <div class="container">
+      <h1>Welcome to my web</h1>
+      <p>Fresh coffee, made with love, every single day.</p>
+      <a href="#menu" class="btn btn-warning btn-lg">View Menu</a>
+    </div>
+  </header>
+
+  <section id="menu" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-5">Our Menu</h2>
+      <div class="row g-4">
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card menu-card h-100">
+            <img src="assets/card1.jpg" class="card-img-top" alt="card1">
+          <div class="card-body text-center">
+            <h5 class="card-title">Espresso</h5>
+      <p class="card-text">Strong and bold shot.</p>
+            <p class="price">$3.00</p>
+       </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card menu-card h-100">
+            <img src="assets/card2.jpg" class="card-img-top" alt="Cappuccino">
+            <div class="card-body text-center">
+        <h5 class="card-title">Cappuccino</h5>
+           <p class="card-text">Creamy foam delight.</p>
+              <p class="price">$4.00</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card menu-card h-100">
+            <img src="assets/card3.jpg" class="card-img-top" alt="Latte">
+          <div class="card-body text-center">
+              <h5 class="card-title">Latte</h5>
+          <p class="card-text">Smooth milky coffee.</p>
+                  <p class="price">$4.50</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card menu-card h-100">
+            <img src="assets/card4.jpg" class="card-img-top" alt="Cold Brew">
+      <div class="card-body text-center">
+              <h5 class="card-title">Cold Brew</h5>
+        <p class="card-text">Chilled and refreshing.</p>
+              <p class="price">$5.00</p>
+        </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <section id="about" class="py-5 about-section">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-12 col-md-6 ">
+          <img src="assets/bg.jpg" alt="Coffee shop" class="img-fluid rounded mb-4 mb-md-0">
+      </div>
+        <div class="col-12 col-md-6">
+     <h2>About Us</h2>
+          <p>habeeiiyy coffee started as a small dream with one goal: serve great coffee with a smile. we will give you the best experienece guys!!!</p>
+              <p>Come sit, relax, and enjoy your coffee with us.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <section id="contact" class="py-5">
+    <div class="container">
+     <h2 class="text-center mb-5">Contact Us</h2>
+   <div class="row justify-content-center">
+       <div class="col-12 col-md-8 col-lg-6">
+        <form id="contactForm">
+    <div class="mb-3">
+              <label for="name" class="form-label">Name</label>
+       <input type="text" class="form-control" id="name" required>
+            </div>
+         <div class="mb-3">
+              <label for="email" class="form-label">Email</label>
+          <input type="email" class="form-control" id="email" required>
+            </div>
+      <div class="mb-3">
+              <label for="message" class="form-label">Message</label>
+         <textarea class="form-control" id="message" rows="4" required></textarea>
+          </div>
+ <button type="submit" class="btn btn-warning w-100">Send Message</button>
+     <p id="formMsg" class="text-center mt-3"></p>
+        </form>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="text-center text-white py-3">
+    <p class="mb-0">&copy; 2026 habeeiiyy  Coffee. All rights reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
